@@ -17,11 +17,12 @@ The value of which will be used in `/incc/ax/**template-name**/get`, and will tr
 The title of the dialog box
 
 ## Example
-`<button href="#" class="button button--information dialog__link"
-            data-buttons="eyJ0ZXh0IjoiQ2hvb3NlIEltYWdlIiwiY2xhc3MiOiJidXR0b24gYnV0dG9uLS1wb3NpdGl2ZSIsImRpc2FibGVkIjp0cnVlfQ=="
-            data-class-name="dialog__imageManager"
-            data-target="{{ id }}"
-            data-template-name="image-manager"
-            data-title="{% trans %}admin.dialog.image_manager.title{% endtrans %}"
-            type="button"
->Choose Image</button>`
+This example is used by the Image Manager:
+`<button href="#" class="button button--information dialog__link"`
+            `data-buttons="eyJ0ZXh0IjoiQ2hvb3NlIEltYWdlIiwiY2xhc3MiOiJidXR0b24gYnV0dG9uLS1wb3NpdGl2ZSIsImRpc2FibGVkIjp0cnVlfQ=="`
+            `data-class-name="dialog__imageManager"`
+            `data-target="{{ id }}"`
+            `data-template-name="image-manager"`
+            `data-title="{% trans %}admin.dialog.image_manager.title{% endtrans %}"`
+            `type="button"`
+`>Choose Image</button>`

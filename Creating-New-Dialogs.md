@@ -1,4 +1,3 @@
-# Creating New Dialogs
 Inachis' dialog system will automatically attempt to attach click events to any HTML element with a `dialog__link` class.
 
 ## Data Attributes

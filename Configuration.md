@@ -1,4 +1,14 @@
+# System Requirements
+
+- PHP 8.3
+- ImageMagick with libheif (Optional: for HEIC -> JPEG conversions)
+
 # System Configuration
+## Optional: Installing ImageMagick with libheif
+The following example is based on Ubuntu, but can be adapter to other Linux distros.
+
+
+## Create you first admininstrator
 Before you can start using inachis, you must create your first administrator from the terminal. This can be done using:
 
 ```bash
@@ -31,6 +41,3 @@ The `security.json` configuration file can be used to configure different securi
             }
         }
     }
-
-# Route Configuration
-Coming soon...
